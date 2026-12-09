@@ -14,7 +14,7 @@
 
 - AC数: <!-- AC_COUNT --> 1817
 - 現在レート: <!-- CURRENT_RATING --> 1024
-- 前回のPerf: <!-- PERFORMANCE --> 946
+- 前回のPerf: <!-- PERFORMANCE --> 945
 
 ### OnlineMathContest
 
