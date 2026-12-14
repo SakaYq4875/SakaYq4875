@@ -13,8 +13,8 @@
 [![AtCoder Trophies](https://atcoder-trophies.vercel.app/api/v1/atcoder?username=sakaYq4875)](https://github.com/KATO-Hiro/AtCoderTrophies)
 
 - AC数: <!-- AC_COUNT --> 1817
-- 現在レート: <!-- CURRENT_RATING --> 1024
-- 前回のPerf: <!-- PERFORMANCE --> 946
+- 現在レート: <!-- CURRENT_RATING --> 1032
+- 前回のPerf: <!-- PERFORMANCE --> 949
 
 ### OnlineMathContest
 
